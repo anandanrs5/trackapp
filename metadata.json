@@ -1,0 +1,6 @@
+{
+  "name": "H2H Payment Tracker",
+  "description": "Offline-first payment ledger for tracking customer work, partial payments, outstanding balances, JSON backups, and Android APK packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
